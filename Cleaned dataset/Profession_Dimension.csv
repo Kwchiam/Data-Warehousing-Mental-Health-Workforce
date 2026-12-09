@@ -1,0 +1,28 @@
+profession_id,Category,Professionals
+101,Clinical Group,Audiologist
+102,Clinical Group,Clinical Psychologist
+103,Clinical Group,Counsellor
+104,Clinical Group,Diagnostic Radiographer
+105,Clinical Group,Dietitian
+106,Clinical Group,Food Service Officer
+107,Clinical Group,Medical Physicist 
+108,Clinical Group,Medical Social Worker
+109,Clinical Group,Medical Record Officer
+110,Clinical Group,Occupational Therapist
+111,Clinical Group,Optometrist
+112,Clinical Group,Physiotherapist
+113,Clinical Group,Radiation Therapist
+114,Clinical Group,Speech-Language Therapist
+115,Laboratory Group,Biochemist
+116,Laboratory Group,Biomedical Scientist
+117,Laboratory Group,Dental Technologist
+118,Laboratory Group,Embryologist
+119,Laboratory Group,Forensic Scientist
+120,Laboratory Group,Medical Geneticist
+121,Laboratory Group,Medical Laboratory Technologist*
+122,Laboratory Group,Microbiologist
+123,Public Health Group,Entomologist
+124,Public Health Group,Environmental Health Officer
+125,Public Health Group,Health Education Officer
+126,Public Health Group,Nutritionist
+127,Clinical Group,Clinical Psychologist and Counsellor

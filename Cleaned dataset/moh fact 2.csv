@@ -1,0 +1,73 @@
+﻿fact_id,Year,Area Type,code_state,State,Prevelance (%) of mental health problems of adults (over 16 years old) ,Prevelance  (%) of mental health problems in children (5-15 years old),Expenditure (in RM) on psychiatric service,Number of Psychiatrist,Number of nurses in psychiatric services within MOH,Number of Clinical Psychologist,Number of Counsellors,Number of clinical workforce working in psychiatric care,Percentage of Mental Health Screening among 16 year old students,Severe depression (DASS21) detected at primary health care (%),Number of hospital psychiatric services,Average bed-occupancy rate
+Perlis_2015,2015,state,9,Perlis,24,4.9,2569300,3,9,0,2,42,86,2.2,1,60.6
+Kedah_2015,2015,state,2,Kedah,26.7,8.2,10134889,9,36,0,4,143,55.1,0.7,3,63.5
+Pulau Pinang_2015,2015,state,7,Pulau Pinang,19.1,10.7,3463556,9,25,2,1,125,71.4,0.2,2,66.6
+Perak_2015,2015,state,8,Perak,17,5.7,89370356,23,336,1,6,1855,58.3,0.9,6,59.9
+Selangor_2015,2015,state,10,Selangor,29.3,13.7,9680519,21,62,1,12,230,52.5,0.9,6,69.6
+WP Kuala Lumpur_2015,2015,state,14,W.P. Kuala Lumpur,39.8,13.6,14506000,19,30,3,0,219,79.5,2,1,92.1
+WP Putrajaya_2015,2015,state,16,W.P. Putrajaya,20.7,12,200000,2,3,1,0,13,79.5,2,1,64.8
+Negeri Sembilan _2015,2015,state,5,Negeri Sembilan,24,11.7,6592056,6,27,0,2,104,74.4,0.9,2,66
+Melaka_2015,2015,state,4,Melaka,22.9,8.9,4482656,4,26,0,1,79,71.5,0.3,1,74.9
+Johor_2015,2015,state,1,Johor,22.2,14,55885589,18,266,2,10,1298,63,0.2,7,39.1
+Pahang_2015,2015,state,6,Pahang,27.8,13.2,10405889,10,54,0,0,126,54.2,0.2,4,58.4
+Terengganu_2015,2015,state,11,Terengganu,26,9.9,5532556,6,22,0,2,103,76.1,0.7,3,64.8
+Kelantan_2015,2015,state,3,Kelantan,39.1,10.3,11204389,8,29,1,3,147,63,0.4,3,93.5
+Sabah_2015,2015,state,12,Sabah,42.9,14.8,20332889,11,146,1,3,474,10.3,0.7,5,69.4
+Sarawak_2015,2015,state,13,Sarawak,35.8,16,23647356,13,176,0,3,559,32.8,0.6,5,50
+WP Labuan_2015,2015,state,15,W.P. Labuan,42.9,14.8,200000,0,0,0,0,0,53.8,2,0,64.8
+Malaysia_2015,2015,country,17,Malaysia,29.2,12.1,268012500,162,1247,0.5,2,5517,63,0.7,50,66.3
+Perlis_2014,2014,state,9,Perlis,26.7,12,2332000,3,10,0.5,2,43,63,1.7,1,51
+Kedah_2014,2014,state,2,Kedah,26.7,12,8880000,9,26,0.5,2,131,63,0.4,2,79.9
+Pulau Pinang_2014,2014,state,7,Pulau Pinang,26.7,12,3191000,8,22,0.5,2,109,63,0.2,2,69.7
+Perak_2014,2014,state,8,Perak,26.7,12,79515000,22,318,0.5,2,1642,63,0.5,6,78.7
+Selangor_2014,2014,state,10,Selangor,26.7,12,8072000,21,65,0.5,2,183,63,1.1,6,61.7
+WP Kuala Lumpur_2014,2014,state,14,W.P. Kuala Lumpur,26.7,12,1050000,13,46,0.5,2,200,63,2.4,1,97.9
+WP Putrajaya_2014,2014,state,16,W.P. Putrajaya,26.7,12,200000,22,3,0.5,2,16,63,0.7,1,0
+Negeri Sembilan _2014,2014,state,5,Negeri Sembilan,26.7,12,5868000,5,24,0.5,2,99,63,0.9,3,70
+Melaka_2014,2014,state,4,Melaka,26.7,12,3962000,4,33,0.5,2,74,63,0.6,1,63.9
+Johor_2014,2014,state,1,Johor,26.7,12,49655000,18,298,0.5,2,1366,63,0.6,7,104.5
+Pahang_2014,2014,state,6,Pahang,26.7,12,9570000,10,51,0.5,2,160,63,0.3,4,61.6
+Terengganu_2014,2014,state,11,Terengganu,26.7,12,4938000,5,22,0.5,2,95,63,1,3,28.4
+Kelantan_2014,2014,state,3,Kelantan,26.7,12,9860000,8,30,0.5,2,146,63,0.3,3,50.1
+Sabah_2014,2014,state,12,Sabah,26.7,12,18061000,12,128,0.5,2,498,63,0.8,5,52.7
+Sarawak_2014,2014,state,13,Sarawak,26.7,12,20951000,11,144,0.5,2,482,63,1.2,5,62.8
+WP Labuan_2014,2014,state,15,W.P. Labuan,26.7,12,200000,0,0,0.5,2,0,63,4.6,0,64.8
+Malaysia_2014,2014,country,17,Malaysia,26.7,12,238045000,151,1220,0.5,2,5244,63,0.7,50,66.6
+Malaysia_2013,2013,country,17,Malaysia,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Malaysia_2012,2012,country,17,Malaysia,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Malaysia_2011,2011,country,17,Malaysia,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Malaysia_2010,2010,country,17,Malaysia,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Perlis_2009,2009,state,9,Perlis,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Kedah_2009,2009,state,2,Kedah,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Pulau Pinang_2009,2009,state,7,Pulau Pinang,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Perak_2009,2009,state,8,Perak,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Selangor_2009,2009,state,10,Selangor,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+WP Kuala Lumpur_2009,2009,state,14,W.P. Kuala Lumpur,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+WP Putrajaya_2009,2009,state,16,W.P. Putrajaya,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Negeri Sembilan _2009,2009,state,5,Negeri Sembilan,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Melaka_2009,2009,state,4,Melaka,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Johor_2009,2009,state,1,Johor,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Pahang_2009,2009,state,6,Pahang,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Terengganu_2009,2009,state,11,Terengganu,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Kelantan_2009,2009,state,3,Kelantan,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Sabah_2009,2009,state,12,Sabah,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Sarawak_2009,2009,state,13,Sarawak,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+WP Labuan_2009,2009,state,15,W.P. Labuan,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Malaysia_2009,2009,country,17,Malaysia,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Perlis_2019,2019,state,9,Perlis,26.7,12,200000,3,31.5,0.5,2,144.5,63,0.7,3,64.8
+Kedah_2019,2019,state,2,Kedah,26.7,12,200000,9,31.5,0.5,2,144.5,63,0.7,3,64.8
+Pulau Pinang_2019,2019,state,7,Pulau Pinang,26.7,12,200000,9,31.5,0.5,2,144.5,63,0.7,3,64.8
+Perak_2019,2019,state,8,Perak,26.7,12,200000,32,31.5,0.5,2,144.5,63,0.7,3,64.8
+Selangor_2019,2019,state,10,Selangor,26.7,12,200000,29,31.5,0.5,2,144.5,63,0.7,3,64.8
+WP Kuala Lumpur_2019,2019,state,14,W.P. Kuala Lumpur,26.7,12,200000,20,31.5,0.5,2,144.5,63,0.7,3,64.8
+WP Putrajaya_2019,2019,state,16,W.P. Putrajaya,26.7,12,200000,3,31.5,0.5,2,144.5,63,0.7,3,64.8
+Negeri Sembilan _2019,2019,state,5,Negeri Sembilan,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Melaka_2019,2019,state,4,Melaka,26.7,12,200000,5,31.5,0.5,2,144.5,63,0.7,3,64.8
+Johor_2019,2019,state,1,Johor,26.7,12,200000,28,31.5,0.5,2,144.5,63,0.7,3,64.8
+Pahang_2019,2019,state,6,Pahang,26.7,12,200000,11,31.5,0.5,2,144.5,63,0.7,3,64.8
+Terengganu_2019,2019,state,11,Terengganu,26.7,12,200000,8,31.5,0.5,2,144.5,63,0.7,3,64.8
+Kelantan_2019,2019,state,3,Kelantan,26.7,12,200000,10,31.5,0.5,2,144.5,63,0.7,3,64.8
+Sabah_2019,2019,state,12,Sabah,26.7,12,200000,13,31.5,0.5,2,144.5,63,0.7,3,64.8
+Sarawak_2019,2019,state,13,Sarawak,26.7,12,200000,22,31.5,0.5,2,144.5,63,0.7,3,64.8
+WP Labuan_2019,2019,state,15,W.P. Labuan,26.7,12,200000,1,31.5,0.5,2,144.5,63,0.7,3,64.8
+Malaysia_2019,2019,country,17,Malaysia,26.7,12,200000,213,31.5,0.5,2,144.5,63,0.7,3,64.8

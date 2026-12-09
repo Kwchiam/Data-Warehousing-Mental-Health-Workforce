@@ -1,0 +1,17 @@
+﻿economy_id,code_state,area_type,state,income_mean,expenditure_mean,gini,poverty_rate
+501,1,state,Johor,8013,4793,0.366,3.9
+502,2,state,Kedah,5522,3359,0.354,8.8
+503,3,state,Kelantan,4874,3223,0.378,12.4
+504,4,state,Melaka,7741,4955,0.383,3.9
+505,5,state,Negeri Sembilan,6707,4350,0.391,4.3
+506,6,state,Pahang,5667,3652,0.33,4.3
+507,8,state,Perak,5645,3564,0.377,7.3
+508,9,state,Perlis,5476,3468,0.334,3.9
+509,7,state,Pulau Pinang,7774,4630,0.359,1.9
+510,12,state,Sabah,5745,2792,0.397,19.5
+511,13,state,Sarawak,5959,3448,0.387,9
+512,10,state,Selangor,10827,5830,0.393,1.2
+513,11,state,Terengganu,6815,4336,0.335,6.1
+514,14,state,W.P. Kuala Lumpur,13257,6913,0.35,0.2
+515,15,state,W.P. Labuan,8319,4097,0.333,3.1
+516,16,state,W.P. Putrajaya,12840,7980,0.361,0.4
